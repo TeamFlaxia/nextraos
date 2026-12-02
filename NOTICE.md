@@ -10,7 +10,7 @@ Studio**. It is not part of unkernel.
 | **NextraOS additions** (this repo: build scripts, rootfs additions, launcher) | **GPL-2.0-or-later** | own |
 | **unkernel** kernel `unkernel.wasm` (`TeamFlaxia/unkernel`, fork of `pithings/unkernel`) | **GPL-2.0-only** | **library**, separate repo, separately loaded, not relicensed; source offered in `TeamFlaxia/unkernel` |
 | **unkernel SDK** | **MIT** | library |
-| **Debian 13 (trixie) aarch64** + installed packages (gcc, libc6-dev, make, Chromium variant, mesa, …) | per-package (GPL/LGPL/BSD/…) | image contents; see `/usr/share/doc/*/copyright` in image |
+| **Debian 13 (trixie) aarch64** + installed packages (gcc, libc6-dev, make, …) | per-package (GPL/LGPL/BSD/…) | image contents; see `/usr/share/doc/*/copyright` in image |
 
 ## Flaxia / Flaxia Studio vs NextraOS vs unkernel
 

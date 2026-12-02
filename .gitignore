@@ -1,6 +1,4 @@
 nextra.erofs
 nextra.ext4
-nextra-chrome.erofs
-nextra-chrome.ext4
 distros.json
 .unkernel/

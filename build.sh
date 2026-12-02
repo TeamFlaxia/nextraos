@@ -22,16 +22,11 @@ if [ -z "$UNKERNEL_DIR" ]; then
 	fi
 fi
 
-# variant: cli (default) or chrome
-variant="${1:-}"; [ "$variant" = "--variant" ] && variant="${2:-chrome}"
-case "$variant" in
-  chrome) name="nextra-chrome"; src="distro-chrome";;
-  *) name="nextra"; src="distro"; variant=cli;;
-esac
+name="nextra"
 
 # stage our distro
 rm -rf "$UNKERNEL_DIR/guest/distro/$name"
-cp -r "$here/$src" "$UNKERNEL_DIR/guest/distro/$name"
+cp -r "$here/distro" "$UNKERNEL_DIR/guest/distro/$name"
 
 cd "$UNKERNEL_DIR"
 ( command -v pnpm >/dev/null && pnpm install --ignore-scripts || true )
