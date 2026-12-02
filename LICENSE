@@ -1,0 +1,11 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+Copyright (C) 2026 TeamFlaxia
+
+NextraOS's own additions (this repository's scripts and rootfs additions) are
+licensed under GPL-2.0-or-later. NextraOS is built on unkernel (MIT SDK +
+GPL-2.0-only kernel, see TeamFlaxia/unkernel) and Debian 13 (trixie) aarch64;
+every package in nextra.erofs carries its own license under
+/usr/share/doc/*/copyright. unkernel is used as a library. The full GPL-2.0
+text ships with unkernel (LICENSE) and Debian packages. See NOTICE.md.
