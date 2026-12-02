@@ -34,6 +34,7 @@ rm -rf "$UNKERNEL_DIR/guest/distro/$name"
 cp -r "$here/$src" "$UNKERNEL_DIR/guest/distro/$name"
 
 cd "$UNKERNEL_DIR"
+( command -v pnpm >/dev/null && pnpm install --ignore-scripts || true )
 bash kernel/build.sh base
 bash guest/build.sh distro "$name"
 
